@@ -18,7 +18,7 @@ Pick a local `.bin`, connect over Web Serial, and flash. No server, no upload, n
 - Baud-rate selection, optional full-chip erase
 - Live progress bar, run log, MD5 verification and clear error messages
 - **中文 / EN** language switch in the top-right corner
-- Fully offline: the page makes **no network requests**
+- Fully offline after loading: no external assets, no API calls, nothing uploaded
 
 ## Quick start
 
